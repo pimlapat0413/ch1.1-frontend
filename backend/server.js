@@ -17,11 +17,11 @@ app.get('/api/demo', async (_req, res, next) => {
     res.json({
       git: {
         title: 'Advanced Git Workflow',
-        detail: 'นางสาวพิมพ์ลภัส หอจงกล',
+        detail: 'ใช้ feature branch และตรวจการเปลี่ยนแปลงผ่าน Pull Request เพิ่ม: นางสาวพิมพ์ลภัส หอจงกล',
       },
       docker: {
         title: 'Advanced Docker',
-        detail: '6704101361',
+        detail: 'ใช้ healthcheck, network และ volume เพื่อรันหลายบริการด้วย Compose: 6704101361',
       },
     })
   } catch (error) {
